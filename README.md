@@ -92,6 +92,8 @@ For the deep dive — protocol frames, the away-park state machine, network
 split-horizon between `api2.cursor.sh` and `*.cursorvm.com` — see
 [**docs/HOW-IT-WORKS.md**](docs/HOW-IT-WORKS.md).
 
+**Catching last-minute messages:** re-run `node scripts/incremental-transcripts.mjs` any time — it merges only new entries into existing transcripts.
+
 ## What you get
 
 ```

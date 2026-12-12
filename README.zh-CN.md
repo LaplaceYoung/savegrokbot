@@ -85,6 +85,8 @@ savegrokbot 搭的正是这条通道的便车：
 深入细节——协议帧格式、away-park 状态机、`api2.cursor.sh` 与 `*.cursorvm.com` 的
 网络分裂——见 [**docs/HOW-IT-WORKS.md**](docs/HOW-IT-WORKS.md)。
 
+**捕捉最后一刻的消息:** 随时重跑 `node scripts/incremental-transcripts.mjs`——它只把新条目合并进已有 transcript。
+
 ## 导出物结构
 
 ```
